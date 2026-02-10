@@ -1,0 +1,1 @@
+actions = ['hello', 'thanks', 'iloveyou', 'Yes', 'help', 'stop','mother','father','love','friend','school','no','please','bathroom']
